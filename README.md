@@ -4,7 +4,7 @@ Focus Guard is an Android-focused productivity app designed to help users stay c
 
 It combines a study timer, Pomodoro timer, stopwatch, app and website blocking, and distraction analytics in one interface.
 
-- **Live Download Page:** https://varun-2024004778.github.io/focus-guard/
+- **Live Download Page:** https://mshaik3-bot.github.io/focus-guard/
 - **Platform:** Android only (`focus-guard.apk`)
 - **Storage & Execution:** 100% offline on-device
 
@@ -38,7 +38,7 @@ It combines a study timer, Pomodoro timer, stopwatch, app and website blocking, 
 - **Settings:** App info, Strict Mode safety rules, Android system permissions, and local data backup/reset.
 
 ## Getting Started (Android Installation)
-1. Download `focus-guard.apk` from [https://varun-2024004778.github.io/focus-guard/](https://varun-2024004778.github.io/focus-guard/) (or `android/app/build/outputs/apk/debug/focus-guard.apk`).
+1. Download `focus-guard.apk` from [https://mshaik3-bot.github.io/focus-guard/](https://mshaik3-bot.github.io/focus-guard/) (or `android/app/build/outputs/apk/debug/focus-guard.apk`).
 2. Transfer or download the APK onto your Android phone.
 3. Open `focus-guard.apk` and follow Android's installation prompts (*Allow from this source* if asked).
 4. Launch **Focus Guard**, open **Settings → Android System Blocker**, and grant **Accessibility Service**, **Usage Access**, and **Display over other apps**.
